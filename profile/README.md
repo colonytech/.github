@@ -8,6 +8,10 @@ httpc / HyperText Transfer Protocol Conjugate & co-rotating `4,096`-byte air-gap
 
 pricklypair / keyless physical boundary authority & mirror policy algebra / [colony-technology/pricklypair](https://github.com/colony-technology/pricklypair)
 
+minefield / shared-state soft-fork consensus node, Dual-Lens Hilbert junction & BIP v0.4.1 / [colony-technology/minefield](https://github.com/colony-technology/minefield)
+
+particleaccelerator / unified Pass H Metal/CUDA cavity engine, co-rotating HTTPC02 & SSTen-B1 Tensor Core resonance / [colony-technology/particleaccelerator](https://github.com/colony-technology/particleaccelerator)
+
 speedrunpapi / exact results with independent proofs / [colony-technology/speedrunpapi](https://github.com/colony-technology/speedrunpapi)
 
 colony-g1 / reproducible Circom G1 benchmark circuits / [colony-technology/colony-g1](https://github.com/colony-technology/colony-g1)
