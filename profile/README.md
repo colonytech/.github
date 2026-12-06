@@ -6,6 +6,8 @@ softspace / boundary-locked reversible state spaces & quotient spine (`draft-lmt
 
 frac / native bare-metal Linux on Softspace built on Omarchy with BIOS 3-stage saturation & elastic `10^15` B cavity paging / [colony-technology/frac](https://github.com/colony-technology/frac)
 
+jolt / native Softspace runtime for full-precision open models (`DeepSeek-V4.1-Flash` + any open model), persistent structured memory, live 3D cavity GUI & voice mode / [colony-technology/jolt](https://github.com/colony-technology/jolt)
+
 speedrunpapi / local universal engine for building and verifying exact native programs and circuits in Softspace (`v0.8.0`) / [colony-technology/speedrunpapi](https://github.com/colony-technology/speedrunpapi)
 
 httpc / HyperText Transfer Protocol Conjugate & co-rotating `4,096`-byte air-gap / [colony-technology/httpc](https://github.com/colony-technology/httpc)
