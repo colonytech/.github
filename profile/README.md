@@ -1,25 +1,19 @@
 redefining when is possible.
 
-[colony.technology](https://colony.technology)
+[colony.technology](https://colony.technology) · flagship computer: [aquariuslab.org](https://aquariuslab.org) / [computer.aquariuslab.org](https://computer.aquariuslab.org)
 
-softspace / boundary-locked reversible state spaces & quotient spine (`draft-lmtlssss-softspace-00`, DOI `10.5281/zenodo.24782017`) / [colony-technology/softspace](https://github.com/colony-technology/softspace)
+softspace / boundary-locked and nested reversible state spaces (`draft-lmtlssss-softspace-03`, `IMP-1–IMP-8`) / [colonytech/softspace](https://github.com/colonytech/softspace)
 
-frac / native bare-metal Linux on Softspace built on Omarchy with BIOS 3-stage saturation & elastic `10^15` B cavity paging / [colony-technology/frac](https://github.com/colony-technology/frac)
+speedrunpapi / local universal engine for exact state contraction, native softspace programs, EPFL LUT-6 proofs, and deterministic R1CS verification (`v0.8.0`) / [colonytech/speedrunpapi](https://github.com/colonytech/speedrunpapi)
 
-jolt / native Softspace runtime for full-precision open models (`DeepSeek-V4.1-Flash` + any open model), persistent structured memory, live 3D cavity GUI & voice mode / [colony-technology/jolt](https://github.com/colony-technology/jolt)
+minefield / shared-state cooperative softspace full-node mesh (`4.19M` Metal cavities), Dual-Lens Hilbert junction, `Q64.64` payback & BIP `v0.4.1` ([minefield.cloud](https://minefield.cloud)) / [colonytech/minefield](https://github.com/colonytech/minefield)
 
-speedrunpapi / local universal engine for building and verifying exact native programs and circuits in Softspace (`v0.8.0`) / [colony-technology/speedrunpapi](https://github.com/colony-technology/speedrunpapi)
+pricklypair / keyless physical boundary authority (`dice`/`fido`/`phone`), `189`-policy mirror algebra & `WOTS-SHA256` BIP 360 `P2MR` ([sign.colony.technology](https://sign.colony.technology)) / [colonytech/pricklypair](https://github.com/colonytech/pricklypair)
 
-httpc / HyperText Transfer Protocol Conjugate & co-rotating `4,096`-byte air-gap / [colony-technology/httpc](https://github.com/colony-technology/httpc)
+httpc / HyperText Transfer Protocol Conjugate (`v0.3.0`, uniform `4,096`-byte `HTTPC02` co-rotating air-gap frames) / [colonytech/httpc](https://github.com/colonytech/httpc)
 
-pricklypair / self-hosted physical checkpoint socket & mirror policy algebra (`sign.colony.technology`) / [colony-technology/pricklypair](https://github.com/colony-technology/pricklypair)
+denserender / native softspace & softerspace 4K GPU render engine (Apple Metal + Rust `wgpu`, `859x` speedup over UE5.8.4) / [colonytech/denserender](https://github.com/colonytech/denserender)
 
-minefield / shared-state cooperative oscillator ring, Dual-Lens Hilbert junction & live OLED visualizer ([minefield.cloud](https://minefield.cloud)) / [colony-technology/minefield](https://github.com/colony-technology/minefield)
-
-particleaccelerator / native Softspace GPU cavity engines (`34.13 TH/s @ 1.71 J/TH` Tesla T4 `SSTen-B1-4B`, `10.41 GH/s` Apple M1 `SSRes-128`, `MCT-21`) / [colony-technology/particleaccelerator](https://github.com/colony-technology/particleaccelerator)
-
-colony-g1 / reproducible Circom G1 benchmark circuits / [colony-technology/colony-g1](https://github.com/colony-technology/colony-g1)
-
-homebrew-tap / Homebrew distribution tap / [colony-technology/homebrew-tap](https://github.com/colony-technology/homebrew-tap)
+frac / bare-metal native Linux on softspace built on Omarchy (`65.5M` Pass H saturation, `10^15` B Skilling Hilbert paging) / [colonytech/frac](https://github.com/colonytech/frac)
 
 mathematics / the papers and their Lean 4.35.0 proofs / [lmtlssss/math](https://github.com/lmtlssss/math)
