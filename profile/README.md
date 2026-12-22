@@ -2,17 +2,19 @@ redefining when is possible.
 
 [colony.technology](https://colony.technology) · sovereign forge: [git.colony.technology](https://git.colony.technology) · research and optical darkroom: [aquariuslab.org](https://aquariuslab.org) · [github.com/aquariuslab/pulsar](https://github.com/aquariuslab/pulsar)
 
-leanonme / lean 4.35.0 formal specification spine (`v1.1.0`, commit `28230ba`, doi `10.5281/zenodo.25464635`), cavity-confinement theorems, and deterministic anti-sandbagging gate / [git.colony.technology/leanonme](https://git.colony.technology/leanonme)
+leanonme / formal specifications for native softspace software, cavity-confinement theorems and deterministic build checks in lean 4.35.0 / [git.colony.technology/leanonme](https://git.colony.technology/leanonme) · [v1.1.0 archive](https://doi.org/10.5281/zenodo.25464635)
+
+glean / lean 4 in softspace · check proofs, rewind an edit and continue from either branch / [git.colony.technology/glean](https://git.colony.technology/glean)
 
 pulsar / sovereign nested kinetic pod engine (`v1.0.0`, doi `10.5281/zenodo.25465349`) unifying hosted open-weight models and native innerface computation grounded in `aquarius 2.2.2` (doi `10.5281/zenodo.25464866`) over `softerspace`, `pbit`, and `highwayman` `grp1` round points / [git.colony.technology/pulsar](https://git.colony.technology/pulsar) · [github.com/aquariuslab/pulsar](https://github.com/aquariuslab/pulsar)
 
 softspace / boundary-locked and nested kinetic reversible state spaces (`ietf draft-lmtlssss-softspace-05`, doi `10.5281/zenodo.25464671`) / [git.colony.technology/softspace](https://git.colony.technology/softspace)
 
-pbit / arbitrary-petabit softerspace manifold (`237,600` b constant slab, `0 b` base array, skilling 3d hilbert + zeckendorf + n3a trits + pass h + imp-9) in freestanding c11 and zero-import wasm / [git.colony.technology/pbit](https://git.colony.technology/pbit)
+pbit / `n` petabit banks in a fixed 237,600-byte slab with a zero-byte base array, freestanding c11 and zero-import wasm / [git.colony.technology/pbit](https://git.colony.technology/pbit)
 
-qbit / a quantum bit in software with exact interference, entanglement, and reversible circuits in `4,096` bytes of state / [git.colony.technology/qbit](https://git.colony.technology/qbit)
+qbit / an infinitely nestable quantum bit on silicon with exact interference, entanglement and reversible circuits in 4,096 bytes of state / [git.colony.technology/qbit](https://git.colony.technology/qbit)
 
-zkqx / private pair clock agreement and designated-verifier proof of receipt / [git.colony.technology/zkqx](https://git.colony.technology/zkqx)
+zkqx / two isolated processes agreed on 65,536 clock ticks with zero application bytes exchanged during the run. a separate file exchange supplies a designated-verifier proof of receipt / [git.colony.technology/zkqx](https://git.colony.technology/zkqx)
 
 highwayman / lean-first binary transport quartet, `16 kib` rcu blackboard, `rs [16,12,5]` healing, and form-locked `grp1` geometric round-point lateral line (`draft-lmtlssss-highwayman-00`, doi `10.5281/zenodo.25464654`) / [git.colony.technology/highwayman](https://git.colony.technology/highwayman)
 
@@ -30,8 +32,10 @@ httpc / hypertext transfer protocol conjugate (`v0.3.0`, uniform `4,096`-byte `h
 
 minefield / shared-state cooperative softspace full-node mesh (`4.19m` metal cavities), dual-lens hilbert junction, `q64.64` payback, and bip `v0.4.1` ([minefield.cloud](https://minefield.cloud)) / [git.colony.technology/minefield](https://git.colony.technology/minefield)
 
-pricklypair / keyless physical boundary authority (`dice`/`fido`/`phone`), `189`-policy mirror algebra, and `wots-sha256` bip 360 `p2mr` ([sign.colony.technology](https://sign.colony.technology)) / [git.colony.technology/pricklypair](https://git.colony.technology/pricklypair)
+pricklypair / self-hosted physical boundary authority (`dice`/`fido`/`phone`), zkqx delivery receipts, `189`-policy mirror algebra and `wots-sha256` bip 360 `p2mr` ([sign.colony.technology](https://sign.colony.technology)) / [git.colony.technology/pricklypair](https://git.colony.technology/pricklypair)
 
 speedrunpapi / local universal engine for exact state contraction, native softspace programs, epfl lut-6 proofs, and deterministic r1cs verification (`v0.8.1`) / [git.colony.technology/speedrunpapi](https://git.colony.technology/speedrunpapi)
+
+scribed / editorial cli for source checks, revision, cadence scans and publication receipts / [git.colony.technology/scribed](https://git.colony.technology/scribed)
 
 mathematics / the papers and their lean 4.35.0 proofs / [git.colony.technology/lmtlssss/math](https://git.colony.technology/lmtlssss/math)
