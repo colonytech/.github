@@ -1,6 +1,6 @@
 redefining when is possible.
 
-[colony.technology](https://colony.technology) · sovereign forge: [git.colony.technology](https://git.colony.technology) · flagship computer: [aquariuslab.org](https://aquariuslab.org) · [github.com/aquariuslab/pulsar](https://github.com/aquariuslab/pulsar)
+[colony.technology](https://colony.technology) · sovereign forge: [git.colony.technology](https://git.colony.technology) · research and optical darkroom: [aquariuslab.org](https://aquariuslab.org) · [github.com/aquariuslab/pulsar](https://github.com/aquariuslab/pulsar)
 
 leanonme / lean 4.35.0 formal specification spine (`v1.1.0`, commit `28230ba`, doi `10.5281/zenodo.25464635`), cavity-confinement theorems, and deterministic anti-sandbagging gate / [git.colony.technology/leanonme](https://git.colony.technology/leanonme)
 
@@ -9,6 +9,10 @@ pulsar / sovereign nested kinetic pod engine (`v1.0.0`, doi `10.5281/zenodo.2546
 softspace / boundary-locked and nested kinetic reversible state spaces (`ietf draft-lmtlssss-softspace-05`, doi `10.5281/zenodo.25464671`) / [git.colony.technology/softspace](https://git.colony.technology/softspace)
 
 pbit / arbitrary-petabit softerspace manifold (`237,600` b constant slab, `0 b` base array, skilling 3d hilbert + zeckendorf + n3a trits + pass h + imp-9) in freestanding c11 and zero-import wasm / [git.colony.technology/pbit](https://git.colony.technology/pbit)
+
+qbit / a quantum bit in software with exact interference, entanglement, and reversible circuits in `4,096` bytes of state / [git.colony.technology/qbit](https://git.colony.technology/qbit)
+
+zkqx / private pair clock agreement and designated-verifier proof of receipt / [git.colony.technology/zkqx](https://git.colony.technology/zkqx)
 
 highwayman / lean-first binary transport quartet, `16 kib` rcu blackboard, `rs [16,12,5]` healing, and form-locked `grp1` geometric round-point lateral line (`draft-lmtlssss-highwayman-00`, doi `10.5281/zenodo.25464654`) / [git.colony.technology/highwayman](https://git.colony.technology/highwayman)
 
