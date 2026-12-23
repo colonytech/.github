@@ -12,9 +12,9 @@ softspace / boundary-locked and nested kinetic reversible state spaces (`ietf dr
 
 pbit / `n` petabit banks in a fixed 237,600-byte slab with a zero-byte base array, freestanding c11 and zero-import wasm / [git.colony.technology/pbit](https://git.colony.technology/pbit)
 
-qbit / an infinitely nestable quantum bit on silicon with exact interference, entanglement and reversible circuits in 4,096 bytes of state / [git.colony.technology/qbit](https://git.colony.technology/qbit)
+qbit / standalone protocol for arbitrary quantum states in softspace · reversible gates, interference and entanglement on silicon / [qbit](https://git.colony.technology/qbit)
 
-zkqx / zero knowledge quantum exchange protocol. paired qbit registers share a clock. one parity sample carries each encrypted bit. the sender verifies a 64-byte or 96-byte proof of receipt. in the clock test, two isolated processes agreed on 65,536 ticks with zero application bytes exchanged. / [git.colony.technology/zkqx](https://git.colony.technology/zkqx)
+zkqx / zero knowledge quantum exchange protocol. send an encrypted message and verify its receipt with a 96-byte bound proof or a 64-byte compact proof. in a separate clock test, two isolated processes advanced 65,536 ticks with zero application bytes exchanged. comparing the sealed traces afterward recovered all 65,536 choices. / [run the exchange](https://git.colony.technology/zkqx/src/branch/main/docs/protocol.md#user-content-run-the-exchange)
 
 highwayman / lean-first binary transport quartet, `16 kib` rcu blackboard, `rs [16,12,5]` healing, and form-locked `grp1` geometric round-point lateral line (`draft-lmtlssss-highwayman-00`, doi `10.5281/zenodo.25464654`) / [git.colony.technology/highwayman](https://git.colony.technology/highwayman)
 
