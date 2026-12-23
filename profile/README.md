@@ -4,7 +4,7 @@ redefining when is possible.
 
 leanonme / formal specifications for native softspace software, cavity-confinement theorems and deterministic build checks in lean 4.35.0 / [git.colony.technology/leanonme](https://git.colony.technology/leanonme) · [v1.1.0 archive](https://doi.org/10.5281/zenodo.25464635)
 
-glean / lean 4 in softspace · check proofs, rewind an edit and continue from either branch / [git.colony.technology/glean](https://git.colony.technology/glean)
+glean / lean 4 toolchain and law language in softspace · write a law once, generate forward and reverse c code, check proofs and rewind edits / [git.colony.technology/glean](https://git.colony.technology/glean)
 
 pulsar / sovereign nested kinetic pod engine (`v1.0.0`, doi `10.5281/zenodo.25465349`) unifying hosted open-weight models and native innerface computation grounded in `aquarius 2.2.2` (doi `10.5281/zenodo.25464866`) over `softerspace`, `pbit`, and `highwayman` `grp1` round points / [git.colony.technology/pulsar](https://git.colony.technology/pulsar) · [github.com/aquariuslab/pulsar](https://github.com/aquariuslab/pulsar)
 
@@ -20,11 +20,17 @@ highwayman / lean-first binary transport quartet, `16 kib` rcu blackboard, `rs [
 
 liquidlight / display-observer optical transport primitive on softspace and softerspace (`draft-lmtlssss-liquidlight-01`, doi `10.5281/zenodo.25464699`, iso c11, zero-import wasm32, metal 4, esm display driver) / [git.colony.technology/liquidlight](https://git.colony.technology/liquidlight)
 
+softpoint / touch is light run backwards. one read follows the light under a finger to the grain that sent it / [git.colony.technology/colonytech/softpoint](https://git.colony.technology/colonytech/softpoint)
+
 softshell / fixed-boundary-cost reactive ui shell and outer language boundary membrane (`0`-allocation n3a wake reconciliation, n2/n5 reversible ui state, zero-import wasm + esm, doi `10.5281/zenodo.25454108`) / [git.colony.technology/softshell](https://git.colony.technology/softshell)
 
 demos / reversible interactive softspace instruments (water, beach, brot, fluid) served on aquariuslab.org subdomains / [git.colony.technology/demos](https://git.colony.technology/demos)
 
 denserender / native softspace and softerspace resolution-unbounded analytic gpu render engine (apple metal + rust `wgpu`, `859x` speedup over ue5.8.4) / [git.colony.technology/denserender](https://git.colony.technology/denserender)
+
+monad / encode a tensor block in reversible fourier rings on softerspace and rewind it bit for bit / [git.colony.technology/monad](https://git.colony.technology/monad)
+
+hologlyph / encode a payload on one optical plate and recover the same bytes in monochrome or rgb / [git.colony.technology/hologlyph](https://git.colony.technology/hologlyph)
 
 frac / bare-metal native linux on softspace built on omarchy (`65.5m` pass h saturation, `10^15 b` skilling hilbert + zeckendorf cavity paging) / [git.colony.technology/frac](https://git.colony.technology/frac)
 
