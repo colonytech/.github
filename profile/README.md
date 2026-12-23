@@ -14,7 +14,7 @@ pbit / `n` petabit banks in a fixed 237,600-byte slab with a zero-byte base arra
 
 qbit / an infinitely nestable quantum bit on silicon with exact interference, entanglement and reversible circuits in 4,096 bytes of state / [git.colony.technology/qbit](https://git.colony.technology/qbit)
 
-zkqx / two isolated processes agreed on 65,536 clock ticks with zero application bytes exchanged during the run. a separate file exchange supplies a designated-verifier proof of receipt / [git.colony.technology/zkqx](https://git.colony.technology/zkqx)
+zkqx / zero knowledge quantum exchange protocol. paired qbit registers share a clock. one parity sample carries each encrypted bit. the sender verifies a 64-byte or 96-byte proof of receipt. in the clock test, two isolated processes agreed on 65,536 ticks with zero application bytes exchanged. / [git.colony.technology/zkqx](https://git.colony.technology/zkqx)
 
 highwayman / lean-first binary transport quartet, `16 kib` rcu blackboard, `rs [16,12,5]` healing, and form-locked `grp1` geometric round-point lateral line (`draft-lmtlssss-highwayman-00`, doi `10.5281/zenodo.25464654`) / [git.colony.technology/highwayman](https://git.colony.technology/highwayman)
 
@@ -30,7 +30,7 @@ frac / bare-metal native linux on softspace built on omarchy (`65.5m` pass h sat
 
 httpc / hypertext transfer protocol conjugate (`v0.3.0`, uniform `4,096`-byte `httpc02` co-rotating air-gap frames) / [git.colony.technology/httpc](https://git.colony.technology/httpc)
 
-minefield / shared-state cooperative softspace full-node mesh (`4.19m` metal cavities), dual-lens hilbert junction, `q64.64` payback, and bip `v0.4.1` ([minefield.cloud](https://minefield.cloud)) / [git.colony.technology/minefield](https://git.colony.technology/minefield)
+minefield / shared-state cooperative softspace full-node mesh (`4.19m` metal cavities), dual-lens hilbert junction, `q64.64` payback, and the [minefield bip](https://git.colony.technology/minefield/src/branch/main/bip/bip-softspace-minefield.md) ([minefield.cloud](https://minefield.cloud)) / [git.colony.technology/minefield](https://git.colony.technology/minefield)
 
 pricklypair / self-hosted physical boundary authority (`dice`/`fido`/`phone`), zkqx delivery receipts, `189`-policy mirror algebra and `wots-sha256` bip 360 `p2mr` ([sign.colony.technology](https://sign.colony.technology)) / [git.colony.technology/pricklypair](https://git.colony.technology/pricklypair)
 
