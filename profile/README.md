@@ -4,15 +4,15 @@ redefining when is possible.
 
 leanonme / formal specifications for native softspace software, cavity-confinement theorems and deterministic build checks in lean 4.35.0 / [git.colony.technology/leanonme](https://git.colony.technology/leanonme) · [v1.1.0 archive](https://doi.org/10.5281/zenodo.25464635)
 
-glean / lean 4 toolchain and law language in softspace · write a law once, generate forward and reverse c code, check proofs and rewind edits / [git.colony.technology/glean](https://git.colony.technology/glean)
+glean / We write a reversible law once. glean proves the return and compiles both directions to C. Nested worlds keep one boundary at every depth. / [git.colony.technology/glean](https://git.colony.technology/glean)
 
 pulsar / sovereign nested kinetic pod engine (`v1.0.0`, doi `10.5281/zenodo.25465349`) unifying hosted open-weight models and native innerface computation grounded in `aquarius 2.2.2` (doi `10.5281/zenodo.25464866`) over `softerspace`, `pbit`, and `highwayman` `grp1` round points / [git.colony.technology/pulsar](https://git.colony.technology/pulsar) · [github.com/aquariuslab/pulsar](https://github.com/aquariuslab/pulsar)
 
 softspace / boundary-locked and nested kinetic reversible state spaces (`ietf draft-lmtlssss-softspace-05`, doi `10.5281/zenodo.25464671`) / [git.colony.technology/softspace](https://git.colony.technology/softspace)
 
-pbit / `n` petabit banks in a fixed 237,600-byte slab with a zero-byte base array, freestanding c11 and zero-import wasm / [git.colony.technology/pbit](https://git.colony.technology/pbit)
+pbit / We address petabits in softerspace and carry reversible programs through one fixed bank. We read, rewind and reuse the same 237,600 bytes. / [git.colony.technology/pbit](https://git.colony.technology/pbit)
 
-qbit / standalone protocol for arbitrary quantum states in softspace · reversible gates, interference and entanglement on silicon / [qbit](https://git.colony.technology/qbit)
+qbit / We represent arbitrary quantum states on classical silicon. We run reversible quantum programs in C at any finite depth through one 4,096-byte boundary. / [qbit](https://git.colony.technology/qbit) · [proof and independent check](https://github.com/colonytech/qbit/blob/main/docs/recognition.md)
 
 zkqx / zero knowledge quantum exchange protocol. send an encrypted message and verify its receipt with a 96-byte bound proof or a 64-byte compact proof. in a separate clock test, two isolated processes advanced 65,536 ticks with zero application bytes exchanged. comparing the sealed traces afterward recovered all 65,536 choices. / [run the exchange](https://git.colony.technology/zkqx/src/branch/main/docs/protocol.md#user-content-run-the-exchange)
 
