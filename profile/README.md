@@ -4,7 +4,7 @@ redefining when is possible.
 
 leanonme / formal specifications for native softspace software, cavity-confinement theorems and deterministic build checks in lean 4.35.0 / [git.colony.technology/leanonme](https://git.colony.technology/leanonme) · [v1.1.0 archive](https://doi.org/10.5281/zenodo.25464635)
 
-glean / we write a reversible law once, prove return and compile both directions to c across nested worlds with one fixed boundary at every depth / [git.colony.technology/glean](https://git.colony.technology/glean)
+glean / we write a reversible law once, prove return and compile both directions to c across nested worlds with one fixed boundary at every depth / [git.colony.technology/glean](https://git.colony.technology/glean) · [revertere harmonia 1.2.0](https://doi.org/10.5281/zenodo.25631083)
 
 pulsar / nested kinetic pod engine (`v1.0.0`, doi `10.5281/zenodo.25465349`) for open-weight models and native innerface computation on `aquarius 2.2.2` (doi `10.5281/zenodo.25464866`), `softerspace`, `pbit` and `highwayman` `grp1` round points / [git.colony.technology/pulsar](https://git.colony.technology/pulsar) · [github.com/aquariuslab/pulsar](https://github.com/aquariuslab/pulsar)
 
