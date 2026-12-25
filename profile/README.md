@@ -4,15 +4,15 @@ redefining when is possible.
 
 leanonme / formal specifications for native softspace software, cavity-confinement theorems and deterministic build checks in lean 4.35.0 / [git.colony.technology/leanonme](https://git.colony.technology/leanonme) · [v1.1.0 archive](https://doi.org/10.5281/zenodo.25464635)
 
-glean / we write a reversible law once, prove return and compile both directions to c across nested worlds with one fixed boundary at every depth / [git.colony.technology/glean](https://git.colony.technology/glean) · [revertere harmonia 1.4.0](https://doi.org/10.5281/zenodo.25633004)
+glean / reversible law language in `.glean`: proves exact return in the kernel and compiles both directions to c across nested worlds with one fixed boundary at every depth / [git.colony.technology/glean](https://git.colony.technology/glean) · [revertere harmonia 1.4.0](https://doi.org/10.5281/zenodo.25633004)
 
 pulsar / nested kinetic pod engine (`v1.0.0`, doi `10.5281/zenodo.25465349`) for open-weight models and native innerface computation on `aquarius 2.2.2` (doi `10.5281/zenodo.25464866`), `softerspace`, `pbit` and `highwayman` `grp1` round points / [git.colony.technology/pulsar](https://git.colony.technology/pulsar) · [github.com/aquariuslab/pulsar](https://github.com/aquariuslab/pulsar)
 
 softspace / boundary-locked and nested kinetic reversible state spaces (`ietf draft-lmtlssss-softspace-05`, doi `10.5281/zenodo.25464671`) / [git.colony.technology/softspace](https://git.colony.technology/softspace)
 
-pbit / we address petabits in softerspace and carry reversible programs through one fixed 237,600-byte bank (`read`, `rewind` and reuse) / [git.colony.technology/pbit](https://git.colony.technology/pbit)
+pbit / addresses petabits in softerspace and carries reversible programs through one fixed 237,600-byte bank (`read`, `rewind` and reuse) / [git.colony.technology/pbit](https://git.colony.technology/pbit)
 
-qbit / we represent arbitrary quantum states on classical silicon and run reversible quantum programs in c at any finite depth through one 4,096-byte boundary / [qbit](https://git.colony.technology/qbit) · [proof and independent check](https://git.colony.technology/qbit/src/branch/main/docs/recognition.md)
+qbit / represents arbitrary quantum states on classical silicon and runs reversible quantum programs in c at any finite depth through one 4,096-byte boundary / [qbit](https://git.colony.technology/qbit) · [proof and independent check](https://git.colony.technology/qbit/src/branch/main/docs/recognition.md)
 
 zkqx / zero-knowledge quantum exchange with 96-byte bound or 64-byte compact receipt proofs and 65,536-tick zero-byte clock recovery across all 65,536 choices / [run the exchange](https://git.colony.technology/zkqx/src/branch/main/docs/protocol.md#user-content-run-the-exchange)
 
